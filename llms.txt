@@ -1,0 +1,23 @@
+# RukJa
+
+> RukJa is a free Android app for the moment an urge hits. People use it to quit porn, to stop masturbating or to keep a self-control (brahmacharya) streak. One button starts 60 seconds of guided breathing with the user's own reasons on the screen. It also has a day streak that keeps everything after a slip, a journal with trigger tags, Reboot 30 (three small actions a day), a night check-in and an AI coach (3 messages a day). No ads. For adults (18+). It is not a porn blocker, has no community and is not a medical device.
+
+- Google Play: https://play.google.com/store/apps/details?id=app.rukja
+- Price: free today; a paid plan called Plus is planned and not on sale yet
+- Platform: Android only
+- Maker: Abhijeet Pratap Singh, India. Contact: rukja.help@gmail.com
+
+## Guides
+
+- [How to quit porn: a plain plan, one urge at a time](https://abhijeetcitated.github.io/rukja-site/how-to-quit-porn.html): Six small steps for the bad hour: your reason, your situations, if-then plans, the urge minute, and what to do after a slip.
+- [How to stop masturbating: what to do when the urge comes](https://abhijeetcitated.github.io/rukja-site/how-to-stop-masturbating.html): For people who have already decided to stop or cut down: change the situation, get through the minute, count days without punishing yourself.
+- [Urge surfing: how to ride out an urge in 60 seconds](https://abhijeetcitated.github.io/rukja-site/urge-surfing.html): Do not fight the urge and do not obey it. Five steps, the common mistakes, and how a timer helps.
+- [How to quit porn with an app: six apps compared, honestly](https://abhijeetcitated.github.io/rukja-site/quit-porn-apps-compared.html): Six Android apps side by side, from what each one's own Google Play page says: blocker, community, what is free.
+- [QUITTR shut down. A free alternative for Android.](https://abhijeetcitated.github.io/rukja-site/quittr-alternative.html): What happened to QUITTR, what to check if you paid, and what RukJa is and is not.
+- [Brahmacharya app: a self-control tracker, one urge at a time](https://abhijeetcitated.github.io/rukja-site/brahmacharya-app.html): A day counter, a 60-second urge button, a journal and an AI coach. No religious content, no health promises.
+
+## About the app
+
+- [Home page and FAQ](https://abhijeetcitated.github.io/rukja-site/): what the app does, what it costs, themes
+- [Privacy policy](https://abhijeetcitated.github.io/rukja-site/privacy.html): what is kept, who processes it, how to delete it
+- [Delete your account](https://abhijeetcitated.github.io/rukja-site/delete-account.html): two ways to delete an account and its data

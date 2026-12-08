@@ -1,16 +1,210 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=privacy.html">
-<title>RukJa</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111214">
+  <meta name="description" content="RukJa is an Android app for the moment an urge hits: a 60-second breathing reset, a day streak, a trigger journal and an AI coach. For quitting porn. No ads.">
+  <link rel="canonical" href="https://abhijeetcitated.github.io/rukja-site/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RukJa">
+  <meta property="og:title" content="RukJa: take a pause, then choose">
+  <meta property="og:url" content="https://abhijeetcitated.github.io/rukja-site/">
+  <meta property="og:image" content="https://abhijeetcitated.github.io/rukja-site/assets/og-rukja.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:description" content="A 60-second breathing reset, trigger journal, and daily check-ins.">
+  <title>RukJa: quit porn app with a 60-second urge button (Android)</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/open-sans-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="preload" href="assets/phone-ember.avif" as="image" type="image/avif" fetchpriority="high">
+  <script src="site.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"RukJa","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"An Android app for the moment an urge hits: a 60-second breathing reset, a day streak, a trigger journal and an AI coach. For adults (18+).","url":"https://abhijeetcitated.github.io/rukja-site/","installUrl":"https://play.google.com/store/apps/details?id=app.rukja","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://abhijeetcitated.github.io/rukja-site/#org", "name": "RukJa", "url": "https://abhijeetcitated.github.io/rukja-site/", "logo": "https://abhijeetcitated.github.io/rukja-site/assets/favicon.png", "email": "rukja.help@gmail.com", "sameAs": ["https://play.google.com/store/apps/details?id=app.rukja"]}, {"@type": "WebSite", "@id": "https://abhijeetcitated.github.io/rukja-site/#site", "name": "RukJa", "url": "https://abhijeetcitated.github.io/rukja-site/", "publisher": {"@id": "https://abhijeetcitated.github.io/rukja-site/#org"}, "inLanguage": "en"}, {"@type": "FAQPage", "@id": "https://abhijeetcitated.github.io/rukja-site/#faq", "mainEntity": [{"@type": "Question", "name": "Is RukJa an app to quit porn?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. RukJa is an Android app for people who want to quit porn or stop masturbating, or do it less. It is built for the minute an urge hits, and it counts the days since your last slip. Guides: how to quit porn, how to stop masturbating, urge surfing and RukJa as a brahmacharya app."}}, {"@type": "Question", "name": "What happens during a reset?", "acceptedAnswer": {"@type": "Answer", "text": "Tap RUK JA on the home screen and follow the breathing timer for 60 seconds. Afterwards, you can log whether the urge passed or is still there."}}, {"@type": "Question", "name": "What can I record in the journal?", "acceptedAnswer": {"@type": "Answer", "text": "Add trigger tags, choose a mood if you want, and write a short note about what happened. Your entries are available to revisit in the Journal tab."}}, {"@type": "Question", "name": "What is Reboot 30?", "acceptedAnswer": {"@type": "Answer", "text": "It’s a 30-day routine with three daily actions: move your body, calm your mind, and check in at night. Your proof shows the activity you’ve logged."}}, {"@type": "Question", "name": "Which themes are available?", "acceptedAnswer": {"@type": "Answer", "text": "RukJa offers Classic and Ember. The gold-accented Chrome theme comes with Plus, a paid plan that is planned and not on sale yet."}}, {"@type": "Question", "name": "What does RukJa cost?", "acceptedAnswer": {"@type": "Answer", "text": "The urge button, streak, journal, Reboot 30, night check-in and 3 coach messages a day are free today, and there are no ads. A paid plan called Plus (more coach, longer proof) is planned and is not on sale yet. The urge button, streak, journal and check-in stay free when it arrives."}}, {"@type": "Question", "name": "What happens to my data?", "acceptedAnswer": {"@type": "Answer", "text": "The urge button, streak, journal and check-in work without an account, on your phone. An account (adults 18+, Google sign-in) backs them up. The coach reads your journal only if you switch that on, and you can delete your account and its data from inside the app. The full list: privacy policy."}}, {"@type": "Question", "name": "Is RukJa a porn blocker?", "acceptedAnswer": {"@type": "Answer", "text": "No. RukJa does not block websites or apps, and it has no community. Apps that do are in our comparison of six quit-porn apps. RukJa is not a medical device and does not diagnose, treat, cure, or prevent any medical condition."}}]}]}
+  </script>
 </head>
 <body>
-<main>
-<p class="brand">RukJa<span class="dot">.</span></p>
-<p><a href="privacy.html">Privacy policy</a> · <a href="delete-account.html">Delete your account</a></p>
-</main>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="RukJa home">
+        <picture><source srcset="assets/rukja-icon.avif" type="image/avif"><img src="assets/rukja-icon.webp" width="42" height="42" alt=""></picture>
+        <span>RukJa<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#features">How it works</a>
+        <a href="#themes">Themes</a>
+        <a href="#faq">FAQ</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+      <a class="store store-header" href="https://play.google.com/store/apps/details?id=app.rukja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dhome">
+        <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+      </a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="brand-line">Focus. Body. Mind.</p>
+          <h1 id="hero-heading">Take a pause.<br><em>Then choose.</em></h1>
+          <p class="hero-description">When an urge hits, take 60 seconds to breathe. RukJa gives you a routine for the moments you want to slow down, reflect, and refocus.</p>
+          <div class="hero-actions">
+            <a class="store store-light" href="https://play.google.com/store/apps/details?id=app.rukja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dhome">
+              <span class="play-icon" aria-hidden="true"></span>
+              <span class="store-copy"><span>Get it on</span><strong>Google Play</strong></span>
+            </a>
+            <a class="text-link" href="#features">Explore the app</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-orbit" aria-hidden="true"></div>
+          <picture><source srcset="assets/phone-ember.avif" type="image/avif"><img class="hero-device hero-device-home" src="assets/phone-ember.webp" width="689" height="1172" alt="RukJa’s Ember home screen with the pause button and streak tracker" fetchpriority="high"></picture>
+          <picture><source srcset="assets/phone-reset.avif" type="image/avif"><img class="hero-device hero-device-reset" src="assets/phone-reset.webp" width="689" height="1133" alt="RukJa's 60-second guided breathing exercise"></picture>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="features-heading">
+      <div class="wrap">
+        <div class="section-heading feature-heading">
+          <h2 id="features-heading">A pause you can practice.</h2>
+          <p>Start with one breath. Make space to notice what set it off and choose what to do next.</p>
+        </div>
+        <div class="feature-layout">
+          <div class="feature-options" role="tablist" aria-label="App features" aria-orientation="vertical">
+            <button class="feature-tab" id="tab-reset" type="button" role="tab" aria-selected="true" aria-controls="feature-preview" data-screen="reset" data-alt="The 60-second guided breathing timer in RukJa">
+              <span class="feature-title">60-second reset</span>
+              <span class="feature-text">Open RukJa and follow a guided breathing timer when an urge hits.</span>
+            </button>
+            <button class="feature-tab" id="tab-journal" type="button" role="tab" aria-selected="false" aria-controls="feature-preview" tabindex="-1" data-screen="journal" data-alt="A RukJa journal entry with its date and trigger tags">
+              <span class="feature-title">Trigger journal</span>
+              <span class="feature-text">Write down what happened, tag your triggers, and revisit your entries.</span>
+            </button>
+            <button class="feature-tab" id="tab-reboot" type="button" role="tab" aria-selected="false" aria-controls="feature-preview" tabindex="-1" data-screen="reboot" data-alt="Reboot 30 checklist with body, mind, and night check-in actions">
+              <span class="feature-title">Reboot 30</span>
+              <span class="feature-text">Follow three daily actions and review the progress you’ve logged.</span>
+            </button>
+            <button class="feature-tab" id="tab-coach" type="button" role="tab" aria-selected="false" aria-controls="feature-preview" tabindex="-1" data-screen="coach" data-alt="A conversation in the RukJa coach screen">
+              <span class="feature-title">Coach check-ins</span>
+              <span class="feature-text">Talk through a moment and choose the coaching tone that suits you.</span>
+            </button>
+          </div>
+          <div id="feature-preview" class="feature-screen" role="tabpanel" aria-labelledby="tab-reset" tabindex="0">
+            <picture><source srcset="assets/phone-reset.avif" type="image/avif"><img id="feature-image" src="assets/phone-reset.webp" width="689" height="1133" alt="The 60-second guided breathing timer in RukJa" loading="lazy"></picture>
+          </div>
+        </div>
+        <noscript><p class="noscript-note">The first app screen is shown here. The feature descriptions are listed beside it.</p></noscript>
+      </div>
+    </section>
+
+    <section id="themes" class="themes" aria-labelledby="themes-heading">
+      <div class="wrap">
+        <div class="section-heading theme-heading">
+          <h2 id="themes-heading">Choose your theme.</h2>
+          <p>Three looks for your RukJa home screen.</p>
+        </div>
+        <div class="theme-grid">
+          <figure class="theme theme-classic">
+            <div class="theme-stage">
+              <picture><source srcset="assets/phone-classic.avif" type="image/avif"><img src="assets/phone-classic.webp" width="689" height="1133" alt="Classic home screen in ivory, white, and deep red" loading="lazy"></picture>
+            </div>
+            <figcaption>
+              <span>Classic</span>
+              <span class="palette" aria-label="Ivory, white, deep red" role="img"><i></i><i></i><i></i></span>
+            </figcaption>
+          </figure>
+          <figure class="theme theme-ember">
+            <div class="theme-stage">
+              <picture><source srcset="assets/phone-ember.avif" type="image/avif"><img src="assets/phone-ember.webp" width="689" height="1172" alt="Ember home screen in black, graphite, and red" loading="lazy"></picture>
+            </div>
+            <figcaption>
+              <span>Ember</span>
+              <span class="palette" aria-label="Black, graphite, red" role="img"><i></i><i></i><i></i></span>
+            </figcaption>
+          </figure>
+          <figure class="theme theme-chrome">
+            <div class="theme-stage">
+              <picture><source srcset="assets/phone-chrome.avif" type="image/avif"><img src="assets/phone-chrome.webp" width="689" height="1039" alt="Chrome home screen in black, graphite, and champagne gold" loading="lazy"></picture>
+            </div>
+            <figcaption>
+              <span>Chrome <small>Plus</small></span>
+              <span class="palette" aria-label="Black, graphite, champagne gold" role="img"><i></i><i></i><i></i></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-heading">
+      <div class="wrap faq-layout">
+        <div class="section-heading">
+          <h2 id="faq-heading">A few answers.</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Is RukJa an app to quit porn?</summary>
+            <p>Yes. RukJa is an Android app for people who want to quit porn or stop masturbating, or do it less. It is built for the minute an urge hits, and it counts the days since your last slip. Guides: <a href="how-to-quit-porn.html">how to quit porn</a>, <a href="how-to-stop-masturbating.html">how to stop masturbating</a>, <a href="urge-surfing.html">urge surfing</a> and <a href="brahmacharya-app.html">RukJa as a brahmacharya app</a>.</p>
+          </details>
+          <details>
+            <summary>What happens during a reset?</summary>
+            <p>Tap RUK JA on the home screen and follow the breathing timer for 60 seconds. Afterwards, you can log whether the urge passed or is still there.</p>
+          </details>
+          <details>
+            <summary>What can I record in the journal?</summary>
+            <p>Add trigger tags, choose a mood if you want, and write a short note about what happened. Your entries are available to revisit in the Journal tab.</p>
+          </details>
+          <details>
+            <summary>What is Reboot 30?</summary>
+            <p>It’s a 30-day routine with three daily actions: move your body, calm your mind, and check in at night. Your proof shows the activity you’ve logged.</p>
+          </details>
+          <details>
+            <summary>Which themes are available?</summary>
+            <p>RukJa offers Classic and Ember. The gold-accented Chrome theme comes with Plus, a paid plan that is planned and not on sale yet.</p>
+          </details>
+          <details>
+            <summary>What does RukJa cost?</summary>
+            <p>The urge button, streak, journal, Reboot 30, night check-in and 3 coach messages a day are free today, and there are no ads. A paid plan called Plus (more coach, longer proof) is planned and is not on sale yet. The urge button, streak, journal and check-in stay free when it arrives.</p>
+          </details>
+          <details>
+            <summary>What happens to my data?</summary>
+            <p>The urge button, streak, journal and check-in work without an account, on your phone. An account (adults 18+, Google sign-in) backs them up. The coach reads your journal only if you switch that on, and you can delete your account and its data from inside the app. The full list: <a href="privacy.html">privacy policy</a>.</p>
+          </details>
+          <details>
+            <summary>Is RukJa a porn blocker?</summary>
+            <p>No. RukJa does not block websites or apps, and it has no community. Apps that do are in our <a href="quit-porn-apps-compared.html">comparison of six quit-porn apps</a>. RukJa is not a medical device and does not diagnose, treat, cure, or prevent any medical condition.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="download" aria-labelledby="download-heading">
+      <div class="wrap download-layout">
+        <picture><source srcset="assets/rukja-feature.avif" type="image/avif"><img class="feature-art" src="assets/rukja-feature.webp" width="1024" height="500" alt="RukJa’s monochrome hooded figure makes a stop gesture beside the words Focus. Body. Mind." loading="lazy"></picture>
+        <div class="download-copy">
+          <h2 id="download-heading">Make room<br>for a pause.</h2>
+          <p>Open the RukJa listing on Google Play.</p>
+          <a class="store store-light" href="https://play.google.com/store/apps/details?id=app.rukja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dhome">
+            <span class="play-icon" aria-hidden="true"></span>
+            <span class="store-copy"><span>Get it on</span><strong>Google Play</strong></span>
+          </a>
+          <p class="download-qr"><img src="qr-play.svg" width="104" height="104" alt="QR code that opens RukJa on Google Play" loading="lazy"><span>On a computer?<br>Scan this with your phone.</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-line">
+      <a class="brand" href="./" aria-label="RukJa home">
+        <picture><source srcset="assets/rukja-icon.avif" type="image/avif"><img src="assets/rukja-icon.webp" width="36" height="36" alt="" loading="lazy"></picture>
+        <span>RukJa<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer"><a href="blog.html">Blog</a><a href="privacy.html">Privacy policy</a><a href="delete-account.html">Delete your account</a><a href="mailto:rukja.help@gmail.com">rukja.help@gmail.com</a></nav>
+      <span class="footer-line-copy">Focus. Body. Mind.</span>
+    </div>
+  </footer>
 </body>
 </html>
